@@ -1,0 +1,17 @@
+[package]
+name = "changeover-analyzer-rs"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Changeover step log analyzer: internal and external time, movable steps, loss Pareto, before and after."
+publish = false
+
+[lib]
+name = "changeover"
+path = "src/lib.rs"
+
+[[bin]]
+name = "changeover-analyzer-rs"
+path = "src/main.rs"
+
+[dependencies]

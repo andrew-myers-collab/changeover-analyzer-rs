@@ -1,0 +1,96 @@
+{
+  "command": "compare",
+  "findings": [
+    {
+      "event_id": "E1",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "E2",
+      "id": "CO011",
+      "message": "step is marked movable",
+      "severity": "info",
+      "step_id": "S3"
+    },
+    {
+      "event_id": "E2",
+      "id": "CO012",
+      "message": "waiting inside the stop",
+      "severity": "warning",
+      "step_id": "S4"
+    },
+    {
+      "event_id": "E3",
+      "id": "CO013",
+      "message": "adjustment loss high",
+      "severity": "info",
+      "step_id": ""
+    },
+    {
+      "event_id": "E4",
+      "id": "CO014",
+      "message": "unassigned time 8.5 min",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "E4",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "E4",
+      "id": "CO007",
+      "message": "unknown category 'buff', used as other",
+      "severity": "warning",
+      "step_id": "S3"
+    }
+  ],
+  "rows": [
+    {
+      "change_%": null,
+      "delta_min": null,
+      "key": "DEMO-A>DEMO-B",
+      "low_n": "low n",
+      "median_after": null,
+      "median_before": 35.0,
+      "n_after": 0,
+      "n_before": 2
+    },
+    {
+      "change_%": null,
+      "delta_min": null,
+      "key": "DEMO-B>DEMO-A",
+      "low_n": "low n",
+      "median_after": null,
+      "median_before": 44.5,
+      "n_after": 0,
+      "n_before": 1
+    },
+    {
+      "change_%": null,
+      "delta_min": null,
+      "key": "DEMO-C>DEMO-D",
+      "low_n": "low n",
+      "median_after": null,
+      "median_before": 20.0,
+      "n_after": 0,
+      "n_before": 1
+    },
+    {
+      "change_%": null,
+      "delta_min": null,
+      "key": "overall",
+      "low_n": "low n",
+      "median_after": null,
+      "median_before": 35.0,
+      "n_after": 0,
+      "n_before": 4
+    }
+  ]
+}

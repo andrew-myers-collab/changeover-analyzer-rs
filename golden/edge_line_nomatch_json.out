@@ -1,0 +1,17 @@
+{
+  "command": "summary",
+  "findings": [],
+  "rows": [
+    {
+      "event_id": "TOTAL",
+      "external": 0,
+      "from>to": "",
+      "internal": 0,
+      "line": "",
+      "movable": 0,
+      "projected": 0,
+      "total": 0,
+      "unassigned": 0
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+event_id,step_id,step_name,category,start,end,movable
+D1,S1,Get tools,prepare,2026-03-02T07:50,2026-03-02T08:10,
+D1,S1,Get tools again,prepare,2026-03-02T07:50,2026-03-02T08:10,
+D1,S2,Polish,polish,2026-03-02T08:10,2026-03-02T08:20,
+D1,S3,Late,mount,2026-03-02T20:00,2026-03-02T21:00,
+D1,S4,Backward,mount,2026-03-02T08:30,2026-03-02T08:20,
+D1,S5,Maybe,mount,2026-03-02T08:20,2026-03-02T08:30,maybe
+D1,S6,Bad second,mount,2026-03-02T08:20:61,2026-03-02T08:30,
+D2,S1,Left out event,mount,2026-03-02T08:00,2026-03-02T08:30,
+X9,S1,Unknown event,mount,2026-03-02T08:00,2026-03-02T08:30,
+D5,,No step id,mount,2026-03-02T08:00,2026-03-02T08:30,
+
+D5,S1,After blank,mount,2026-03-02T08:00,2026-03-02T08:30,

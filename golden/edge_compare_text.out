@@ -1,0 +1,5 @@
+key            n_before  median_before  n_after  median_after  delta_min  change_%  low_n
+DEMO-A>DEMO-B         1           40.0        1          30.0      -10.0     -25.0  low n
+DEMO-B>DEMO-A         1           44.5        0             -          -         -  low n
+DEMO-C>DEMO-D         0              -        1          20.0          -         -  low n
+overall               2           42.2        2          25.0      -17.2     -40.8  low n

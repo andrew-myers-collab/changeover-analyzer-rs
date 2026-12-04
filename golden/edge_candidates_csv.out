@@ -1,0 +1,4 @@
+event_id,step_id,step_name,category,internal_min,rule_id
+E1,S1,step S1,prepare,10.0,CO010
+E2,S3,Wipe table,clean,15.0,CO011
+E4,S1,Get parts,prepare,0.5,CO010

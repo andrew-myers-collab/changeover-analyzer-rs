@@ -1,0 +1,12 @@
+event_id  line    from>to        total  internal  external  unassigned  movable  projected
+E1        LINE-1  DEMO-A>DEMO-B   40.0      38.0      10.0         2.0     10.0       30.0
+E2        LINE-1  DEMO-B>DEMO-A   44.5      59.2       5.5         0.0     15.0       29.5
+E3        LINE-2  DEMO-A>DEMO-B   30.0      35.0      29.0         0.0      0.0       30.0
+E4        LINE-2  DEMO-C>DEMO-D   20.0      11.5       0.0         8.5      0.5       19.5
+TOTAL                            134.5     143.7      44.5        10.5     25.5      109.0
+internal sum 143.7 min = covered 124.0 + overlap 19.8 (parallel work)
+findings:
+CO012 warning E2 S4 waiting inside the stop
+CO013 info E3 - adjustment loss high
+CO014 warning E4 - unassigned time 8.5 min
+CO007 warning E4 S3 unknown category 'buff', used as other

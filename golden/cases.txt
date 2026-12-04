@@ -1,0 +1,30 @@
+# name | expected exit code | arguments (separated by spaces)
+summary_json|0|summary --events samples/events.csv --steps samples/steps.csv --format json
+summary_text|0|summary --events samples/events.csv --steps samples/steps.csv
+summary_line2_csv|0|summary --events samples/events.csv --steps samples/steps.csv --line LINE-2 --format csv
+candidates_json|0|candidates --events samples/events.csv --steps samples/steps.csv --format json
+candidates_min13_text|0|candidates --events samples/events.csv --steps samples/steps.csv --min-minutes 13
+pareto_pair_json|0|pareto --events samples/events.csv --steps samples/steps.csv --format json
+pareto_category_text|0|pareto --events samples/events.csv --steps samples/steps.csv --by category
+compare_period_json|0|compare --events samples/events.csv --steps samples/steps.csv --before before --after after --format json
+compare_split_text|0|compare --events samples/events.csv --steps samples/steps.csv --split 2026-03-01
+check_clean_text|0|check --events samples/events.csv --steps samples/steps.csv
+check_bad_json|2|check --events samples/events.csv --steps samples/bad_steps.csv --format json
+summary_bad_steps|2|summary --events samples/events.csv --steps samples/bad_steps.csv
+edge_summary_json|0|summary --events golden/inputs/edge_events.csv --steps golden/inputs/edge_steps.csv --format json
+edge_summary_text|0|summary --events golden/inputs/edge_events.csv --steps golden/inputs/edge_steps.csv
+edge_candidates_csv|0|candidates --events golden/inputs/edge_events.csv --steps golden/inputs/edge_steps.csv --format csv --min-minutes 0
+edge_pareto_category_json|0|pareto --events golden/inputs/edge_events.csv --steps golden/inputs/edge_steps.csv --by category --format json
+edge_compare_text|0|compare --events golden/inputs/edge_events.csv --steps golden/inputs/edge_steps.csv --before before --after after
+edge_compare_split_json|0|compare --events golden/inputs/edge_events.csv --steps golden/inputs/edge_steps.csv --split 2026-03-10 --format json
+edge_check_strict|1|check --strict --events golden/inputs/edge_events.csv --steps golden/inputs/edge_steps.csv
+edge_rules_custom_json|0|summary --events golden/inputs/edge_events.csv --steps golden/inputs/edge_steps.csv --rules golden/inputs/rules_custom.json --format json
+edge_line_nomatch_json|0|summary --events golden/inputs/edge_events.csv --steps golden/inputs/edge_steps.csv --line LINE-9 --format json
+edge_line_nomatch_text|0|summary --events golden/inputs/edge_events.csv --steps golden/inputs/edge_steps.csv --line LINE-9
+defects_check_json|2|check --events golden/inputs/defect_events.csv --steps golden/inputs/defect_steps.csv --format json
+defects_check_text|2|check --events golden/inputs/defect_events.csv --steps golden/inputs/defect_steps.csv
+defects_check_csv|2|check --events golden/inputs/defect_events.csv --steps golden/inputs/defect_steps.csv --format csv
+defects_summary|2|summary --events golden/inputs/defect_events.csv --steps golden/inputs/defect_steps.csv
+rules_bad_check|2|check --events samples/events.csv --steps samples/steps.csv --rules golden/inputs/rules_bad.json
+missing_file_check|2|check --events golden/inputs/no_such_file.csv --steps samples/steps.csv
+rules_missing_summary|2|summary --events samples/events.csv --steps samples/steps.csv --rules golden/inputs/no_such_rules.json

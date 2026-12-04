@@ -1,0 +1,137 @@
+{
+  "command": "pareto",
+  "findings": [
+    {
+      "event_id": "E1",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "E2",
+      "id": "CO011",
+      "message": "step is marked movable",
+      "severity": "info",
+      "step_id": "S3"
+    },
+    {
+      "event_id": "E2",
+      "id": "CO012",
+      "message": "waiting inside the stop",
+      "severity": "warning",
+      "step_id": "S4"
+    },
+    {
+      "event_id": "E3",
+      "id": "CO013",
+      "message": "adjustment loss high",
+      "severity": "info",
+      "step_id": ""
+    },
+    {
+      "event_id": "E4",
+      "id": "CO014",
+      "message": "unassigned time 8.5 min",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "E4",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "E4",
+      "id": "CO007",
+      "message": "unknown category 'buff', used as other",
+      "severity": "warning",
+      "step_id": "S3"
+    }
+  ],
+  "rows": [
+    {
+      "cum_%": 24.3,
+      "events": 2,
+      "key": "adjust",
+      "loss_min": 35.0,
+      "mean_min": 17.5,
+      "median_min": 17.5,
+      "share_%": 24.3
+    },
+    {
+      "cum_%": 44.9,
+      "events": 2,
+      "key": "remove",
+      "loss_min": 29.5,
+      "mean_min": 14.8,
+      "median_min": 14.8,
+      "share_%": 20.5
+    },
+    {
+      "cum_%": 60.9,
+      "events": 2,
+      "key": "trial",
+      "loss_min": 23.0,
+      "mean_min": 11.5,
+      "median_min": 11.5,
+      "share_%": 16.0
+    },
+    {
+      "cum_%": 72.7,
+      "events": 2,
+      "key": "mount",
+      "loss_min": 17.0,
+      "mean_min": 8.5,
+      "median_min": 8.5,
+      "share_%": 11.8
+    },
+    {
+      "cum_%": 83.1,
+      "events": 1,
+      "key": "clean",
+      "loss_min": 15.0,
+      "mean_min": 15.0,
+      "median_min": 15.0,
+      "share_%": 10.4
+    },
+    {
+      "cum_%": 90.4,
+      "events": 2,
+      "key": "prepare",
+      "loss_min": 10.5,
+      "mean_min": 5.2,
+      "median_min": 5.2,
+      "share_%": 7.3
+    },
+    {
+      "cum_%": 93.9,
+      "events": 1,
+      "key": "wait",
+      "loss_min": 5.0,
+      "mean_min": 5.0,
+      "median_min": 5.0,
+      "share_%": 3.5
+    },
+    {
+      "cum_%": 97.2,
+      "events": 1,
+      "key": "transport",
+      "loss_min": 4.8,
+      "mean_min": 4.8,
+      "median_min": 4.8,
+      "share_%": 3.3
+    },
+    {
+      "cum_%": 100.0,
+      "events": 1,
+      "key": "other",
+      "loss_min": 4.0,
+      "mean_min": 4.0,
+      "median_min": 4.0,
+      "share_%": 2.8
+    }
+  ]
+}

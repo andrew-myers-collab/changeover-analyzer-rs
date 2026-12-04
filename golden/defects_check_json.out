@@ -1,0 +1,259 @@
+{
+  "command": "check",
+  "findings": [
+    {
+      "event_id": "",
+      "id": "CO001",
+      "message": "events line 6: empty event_id",
+      "severity": "error",
+      "step_id": ""
+    },
+    {
+      "event_id": "D1",
+      "id": "CO002",
+      "message": "duplicate event_id",
+      "severity": "error",
+      "step_id": ""
+    },
+    {
+      "event_id": "D1",
+      "id": "CO002",
+      "message": "duplicate step_id in this event",
+      "severity": "error",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "D1",
+      "id": "CO007",
+      "message": "unknown category 'polish', used as other",
+      "severity": "warning",
+      "step_id": "S2"
+    },
+    {
+      "event_id": "D1",
+      "id": "CO006",
+      "message": "step is far outside the changeover window",
+      "severity": "warning",
+      "step_id": "S3"
+    },
+    {
+      "event_id": "D1",
+      "id": "CO003",
+      "message": "step end is before start",
+      "severity": "error",
+      "step_id": "S4"
+    },
+    {
+      "event_id": "D1",
+      "id": "CO001",
+      "message": "bad movable value 'maybe'",
+      "severity": "error",
+      "step_id": "S5"
+    },
+    {
+      "event_id": "D1",
+      "id": "CO001",
+      "message": "second must be in 0..59, not 61",
+      "severity": "error",
+      "step_id": "S6"
+    },
+    {
+      "event_id": "D10",
+      "id": "CO001",
+      "message": "bad date-time '2026-03-02 08:00'",
+      "severity": "error",
+      "step_id": ""
+    },
+    {
+      "event_id": "D2",
+      "id": "CO001",
+      "message": "day 30 must be in range 1..28 for month 2 in year 2026",
+      "severity": "error",
+      "step_id": ""
+    },
+    {
+      "event_id": "D3",
+      "id": "CO003",
+      "message": "first_good_at is not after stop_at",
+      "severity": "error",
+      "step_id": ""
+    },
+    {
+      "event_id": "D4",
+      "id": "CO001",
+      "message": "time data '2026-13-01T08:00' does not match format '%Y-%m-%dT%H:%M'",
+      "severity": "error",
+      "step_id": ""
+    },
+    {
+      "event_id": "D5",
+      "id": "CO001",
+      "message": "steps line 11: empty event_id or step_id",
+      "severity": "error",
+      "step_id": ""
+    },
+    {
+      "event_id": "D6",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "D7",
+      "id": "CO001",
+      "message": "second must be in 0..59, not 60",
+      "severity": "error",
+      "step_id": ""
+    },
+    {
+      "event_id": "D8",
+      "id": "CO001",
+      "message": "unconverted data remains: 0",
+      "severity": "error",
+      "step_id": ""
+    },
+    {
+      "event_id": "D9",
+      "id": "CO001",
+      "message": "year must be in 1..9999, not 0",
+      "severity": "error",
+      "step_id": ""
+    },
+    {
+      "event_id": "X9",
+      "id": "CO004",
+      "message": "step names an unknown event",
+      "severity": "error",
+      "step_id": "S1"
+    }
+  ],
+  "rows": [
+    {
+      "event_id": "",
+      "id": "CO001",
+      "message": "events line 6: empty event_id",
+      "severity": "error",
+      "step_id": ""
+    },
+    {
+      "event_id": "D1",
+      "id": "CO002",
+      "message": "duplicate event_id",
+      "severity": "error",
+      "step_id": ""
+    },
+    {
+      "event_id": "D1",
+      "id": "CO002",
+      "message": "duplicate step_id in this event",
+      "severity": "error",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "D1",
+      "id": "CO007",
+      "message": "unknown category 'polish', used as other",
+      "severity": "warning",
+      "step_id": "S2"
+    },
+    {
+      "event_id": "D1",
+      "id": "CO006",
+      "message": "step is far outside the changeover window",
+      "severity": "warning",
+      "step_id": "S3"
+    },
+    {
+      "event_id": "D1",
+      "id": "CO003",
+      "message": "step end is before start",
+      "severity": "error",
+      "step_id": "S4"
+    },
+    {
+      "event_id": "D1",
+      "id": "CO001",
+      "message": "bad movable value 'maybe'",
+      "severity": "error",
+      "step_id": "S5"
+    },
+    {
+      "event_id": "D1",
+      "id": "CO001",
+      "message": "second must be in 0..59, not 61",
+      "severity": "error",
+      "step_id": "S6"
+    },
+    {
+      "event_id": "D10",
+      "id": "CO001",
+      "message": "bad date-time '2026-03-02 08:00'",
+      "severity": "error",
+      "step_id": ""
+    },
+    {
+      "event_id": "D2",
+      "id": "CO001",
+      "message": "day 30 must be in range 1..28 for month 2 in year 2026",
+      "severity": "error",
+      "step_id": ""
+    },
+    {
+      "event_id": "D3",
+      "id": "CO003",
+      "message": "first_good_at is not after stop_at",
+      "severity": "error",
+      "step_id": ""
+    },
+    {
+      "event_id": "D4",
+      "id": "CO001",
+      "message": "time data '2026-13-01T08:00' does not match format '%Y-%m-%dT%H:%M'",
+      "severity": "error",
+      "step_id": ""
+    },
+    {
+      "event_id": "D5",
+      "id": "CO001",
+      "message": "steps line 11: empty event_id or step_id",
+      "severity": "error",
+      "step_id": ""
+    },
+    {
+      "event_id": "D6",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "D7",
+      "id": "CO001",
+      "message": "second must be in 0..59, not 60",
+      "severity": "error",
+      "step_id": ""
+    },
+    {
+      "event_id": "D8",
+      "id": "CO001",
+      "message": "unconverted data remains: 0",
+      "severity": "error",
+      "step_id": ""
+    },
+    {
+      "event_id": "D9",
+      "id": "CO001",
+      "message": "year must be in 1..9999, not 0",
+      "severity": "error",
+      "step_id": ""
+    },
+    {
+      "event_id": "X9",
+      "id": "CO004",
+      "message": "step names an unknown event",
+      "severity": "error",
+      "step_id": "S1"
+    }
+  ]
+}

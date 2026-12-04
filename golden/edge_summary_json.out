@@ -1,0 +1,111 @@
+{
+  "command": "summary",
+  "findings": [
+    {
+      "event_id": "E1",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "E2",
+      "id": "CO011",
+      "message": "step is marked movable",
+      "severity": "info",
+      "step_id": "S3"
+    },
+    {
+      "event_id": "E2",
+      "id": "CO012",
+      "message": "waiting inside the stop",
+      "severity": "warning",
+      "step_id": "S4"
+    },
+    {
+      "event_id": "E3",
+      "id": "CO013",
+      "message": "adjustment loss high",
+      "severity": "info",
+      "step_id": ""
+    },
+    {
+      "event_id": "E4",
+      "id": "CO014",
+      "message": "unassigned time 8.5 min",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "E4",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "E4",
+      "id": "CO007",
+      "message": "unknown category 'buff', used as other",
+      "severity": "warning",
+      "step_id": "S3"
+    }
+  ],
+  "rows": [
+    {
+      "event_id": "E1",
+      "external": 10.0,
+      "from>to": "DEMO-A>DEMO-B",
+      "internal": 38.0,
+      "line": "LINE-1",
+      "movable": 10.0,
+      "projected": 30.0,
+      "total": 40.0,
+      "unassigned": 2.0
+    },
+    {
+      "event_id": "E2",
+      "external": 5.5,
+      "from>to": "DEMO-B>DEMO-A",
+      "internal": 59.2,
+      "line": "LINE-1",
+      "movable": 15.0,
+      "projected": 29.5,
+      "total": 44.5,
+      "unassigned": 0.0
+    },
+    {
+      "event_id": "E3",
+      "external": 29.0,
+      "from>to": "DEMO-A>DEMO-B",
+      "internal": 35.0,
+      "line": "LINE-2",
+      "movable": 0.0,
+      "projected": 30.0,
+      "total": 30.0,
+      "unassigned": 0.0
+    },
+    {
+      "event_id": "E4",
+      "external": 0.0,
+      "from>to": "DEMO-C>DEMO-D",
+      "internal": 11.5,
+      "line": "LINE-2",
+      "movable": 0.5,
+      "projected": 19.5,
+      "total": 20.0,
+      "unassigned": 8.5
+    },
+    {
+      "event_id": "TOTAL",
+      "external": 44.5,
+      "from>to": "",
+      "internal": 143.7,
+      "line": "",
+      "movable": 25.5,
+      "projected": 109.0,
+      "total": 134.5,
+      "unassigned": 10.5
+    }
+  ]
+}

@@ -1,0 +1,567 @@
+{
+  "command": "check",
+  "findings": [
+    {
+      "event_id": "CO-0001",
+      "id": "CO003",
+      "message": "step end is before start",
+      "severity": "error",
+      "step_id": "S9"
+    },
+    {
+      "event_id": "CO-0003",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0004",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0005",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0006",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0007",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0008",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0009",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0010",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0011",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0012",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0013",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0014",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0015",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0016",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0017",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0018",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0019",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0020",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0021",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0022",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0023",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0024",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0025",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0026",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0027",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0028",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0029",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0030",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0031",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0032",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0033",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0034",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0035",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0036",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0037",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0038",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0039",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0040",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-9999",
+      "id": "CO004",
+      "message": "step names an unknown event",
+      "severity": "error",
+      "step_id": "S1"
+    }
+  ],
+  "rows": [
+    {
+      "event_id": "CO-0001",
+      "id": "CO003",
+      "message": "step end is before start",
+      "severity": "error",
+      "step_id": "S9"
+    },
+    {
+      "event_id": "CO-0003",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0004",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0005",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0006",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0007",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0008",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0009",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0010",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0011",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0012",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0013",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0014",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0015",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0016",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0017",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0018",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0019",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0020",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0021",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0022",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0023",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0024",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0025",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0026",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0027",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0028",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0029",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0030",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0031",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0032",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0033",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0034",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0035",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0036",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0037",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0038",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0039",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0040",
+      "id": "CO005",
+      "message": "event has no steps",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-9999",
+      "id": "CO004",
+      "message": "step names an unknown event",
+      "severity": "error",
+      "step_id": "S1"
+    }
+  ]
+}

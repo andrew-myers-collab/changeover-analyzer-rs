@@ -1,0 +1,455 @@
+{
+  "command": "compare",
+  "findings": [
+    {
+      "event_id": "CO-0001",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "CO-0001",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S2"
+    },
+    {
+      "event_id": "CO-0002",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "CO-0002",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S2"
+    },
+    {
+      "event_id": "CO-0003",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "CO-0003",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S2"
+    },
+    {
+      "event_id": "CO-0004",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "CO-0004",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S2"
+    },
+    {
+      "event_id": "CO-0005",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "CO-0005",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S2"
+    },
+    {
+      "event_id": "CO-0006",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "CO-0006",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S2"
+    },
+    {
+      "event_id": "CO-0007",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "CO-0007",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S2"
+    },
+    {
+      "event_id": "CO-0007",
+      "id": "CO012",
+      "message": "waiting inside the stop",
+      "severity": "warning",
+      "step_id": "S4"
+    },
+    {
+      "event_id": "CO-0008",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "CO-0008",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S2"
+    },
+    {
+      "event_id": "CO-0009",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "CO-0009",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S2"
+    },
+    {
+      "event_id": "CO-0010",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "CO-0010",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S2"
+    },
+    {
+      "event_id": "CO-0011",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "CO-0011",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S2"
+    },
+    {
+      "event_id": "CO-0012",
+      "id": "CO014",
+      "message": "unassigned time 6.0 min",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0012",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "CO-0012",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S2"
+    },
+    {
+      "event_id": "CO-0013",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "CO-0013",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S2"
+    },
+    {
+      "event_id": "CO-0014",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "CO-0014",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S2"
+    },
+    {
+      "event_id": "CO-0015",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "CO-0015",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S2"
+    },
+    {
+      "event_id": "CO-0016",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "CO-0016",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S2"
+    },
+    {
+      "event_id": "CO-0017",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "CO-0017",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S2"
+    },
+    {
+      "event_id": "CO-0018",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "CO-0018",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S2"
+    },
+    {
+      "event_id": "CO-0019",
+      "id": "CO013",
+      "message": "adjustment loss high",
+      "severity": "info",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0019",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "CO-0019",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S2"
+    },
+    {
+      "event_id": "CO-0020",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "CO-0020",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S2"
+    },
+    {
+      "event_id": "CO-0023",
+      "id": "CO011",
+      "message": "step is marked movable",
+      "severity": "info",
+      "step_id": "S4"
+    },
+    {
+      "event_id": "CO-0027",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "CO-0027",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S2"
+    },
+    {
+      "event_id": "CO-0030",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "CO-0030",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S2"
+    },
+    {
+      "event_id": "CO-0033",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "CO-0033",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S2"
+    },
+    {
+      "event_id": "CO-0035",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "CO-0035",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S2"
+    },
+    {
+      "event_id": "CO-0036",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "CO-0036",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S2"
+    }
+  ],
+  "rows": [
+    {
+      "change_%": -38.4,
+      "delta_min": -30.5,
+      "key": "DEMO-A>DEMO-B",
+      "low_n": "",
+      "median_after": 49.0,
+      "median_before": 79.5,
+      "n_after": 3,
+      "n_before": 4
+    },
+    {
+      "change_%": -38.5,
+      "delta_min": -27.5,
+      "key": "DEMO-B>DEMO-C",
+      "low_n": "",
+      "median_after": 44.0,
+      "median_before": 71.5,
+      "n_after": 3,
+      "n_before": 4
+    },
+    {
+      "change_%": -20.7,
+      "delta_min": -19.0,
+      "key": "DEMO-C>DEMO-A",
+      "low_n": "",
+      "median_after": 73.0,
+      "median_before": 92.0,
+      "n_after": 4,
+      "n_before": 3
+    },
+    {
+      "change_%": -28.4,
+      "delta_min": -19.0,
+      "key": "DEMO-C>DEMO-D",
+      "low_n": "",
+      "median_after": 48.0,
+      "median_before": 67.0,
+      "n_after": 4,
+      "n_before": 3
+    },
+    {
+      "change_%": -26.5,
+      "delta_min": -18.0,
+      "key": "DEMO-D>DEMO-A",
+      "low_n": "",
+      "median_after": 50.0,
+      "median_before": 68.0,
+      "n_after": 3,
+      "n_before": 3
+    },
+    {
+      "change_%": -15.2,
+      "delta_min": -12.0,
+      "key": "DEMO-D>DEMO-B",
+      "low_n": "",
+      "median_after": 67.0,
+      "median_before": 79.0,
+      "n_after": 3,
+      "n_before": 3
+    },
+    {
+      "change_%": -30.6,
+      "delta_min": -22.0,
+      "key": "overall",
+      "low_n": "",
+      "median_after": 50.0,
+      "median_before": 72.0,
+      "n_after": 20,
+      "n_before": 20
+    }
+  ]
+}

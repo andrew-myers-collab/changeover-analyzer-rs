@@ -1,0 +1,17 @@
+event_id,step_id,step_name,category,start,end,movable
+E1,S1,step S1,prepare,2026-03-02T07:50,2026-03-02T08:10,
+E1,S2,step S2,remove,2026-03-02T08:10,2026-03-02T08:20,
+E1,S3,step S3,mount,2026-03-02T08:20,2026-03-02T08:30,
+E1,S4,step S4,trial,2026-03-02T08:32,2026-03-02T08:40,
+E2,S1,"Fetch gauge, clamps",transport,2026-03-03T09:55,2026-03-03T10:05:15,no
+E2,S2,Remove fixture,remove,2026-03-03T10:00:30,2026-03-03T10:20,
+E2,S3,Wipe table,clean,2026-03-03T10:10,2026-03-03T10:25,yes
+E2,S4,Wait for crane,WAIT,2026-03-03T10:25,2026-03-03T10:30,
+E2,S5,Adjust stop,adjust,2026-03-03T10:30,2026-03-03T10:45,
+E2,S6,Zero step,inspect,2026-03-03T10:40,2026-03-03T10:40,
+E3,S1,Adjust,adjust,2026-03-04T06:00,2026-03-04T06:20,
+E3,S2,Trial run,trial,2026-03-04T06:15,2026-03-04T06:30,
+E3,S3,Pre-stage,prepare,2026-03-04T05:30,2026-03-04T05:59,
+E4,S1,Get parts,prepare,2026-03-05T14:00,2026-03-05T14:00:30,
+E4,S2,Swap,mount,2026-03-05T14:05,2026-03-05T14:12,
+E4,S3,Buff edge,buff,2026-03-05T14:12,2026-03-05T14:16,

@@ -1,0 +1,12 @@
+event_id  step_id  step_name               category  internal_min  rule_id
+CO-0001   S1       Get tools and material  prepare           14.0  CO010
+CO-0002   S1       Get tools and material  prepare           13.0  CO010
+CO-0005   S1       Get tools and material  prepare           13.0  CO010
+CO-0007   S1       Get tools and material  prepare           13.0  CO010
+CO-0008   S1       Get tools and material  prepare           13.0  CO010
+CO-0011   S1       Get tools and material  prepare           14.0  CO010
+CO-0012   S1       Get tools and material  prepare           14.0  CO010
+CO-0014   S1       Get tools and material  prepare           13.0  CO010
+CO-0020   S1       Get tools and material  prepare           13.0  CO010
+CO-0033   S1       Get tools and material  prepare           13.0  CO010
+CO-0036   S1       Get tools and material  prepare           13.0  CO010

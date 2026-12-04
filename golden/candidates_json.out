@@ -1,0 +1,793 @@
+{
+  "command": "candidates",
+  "findings": [
+    {
+      "event_id": "CO-0001",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "CO-0001",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S2"
+    },
+    {
+      "event_id": "CO-0002",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "CO-0002",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S2"
+    },
+    {
+      "event_id": "CO-0003",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "CO-0003",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S2"
+    },
+    {
+      "event_id": "CO-0004",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "CO-0004",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S2"
+    },
+    {
+      "event_id": "CO-0005",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "CO-0005",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S2"
+    },
+    {
+      "event_id": "CO-0006",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "CO-0006",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S2"
+    },
+    {
+      "event_id": "CO-0007",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "CO-0007",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S2"
+    },
+    {
+      "event_id": "CO-0007",
+      "id": "CO012",
+      "message": "waiting inside the stop",
+      "severity": "warning",
+      "step_id": "S4"
+    },
+    {
+      "event_id": "CO-0008",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "CO-0008",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S2"
+    },
+    {
+      "event_id": "CO-0009",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "CO-0009",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S2"
+    },
+    {
+      "event_id": "CO-0010",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "CO-0010",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S2"
+    },
+    {
+      "event_id": "CO-0011",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "CO-0011",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S2"
+    },
+    {
+      "event_id": "CO-0012",
+      "id": "CO014",
+      "message": "unassigned time 6.0 min",
+      "severity": "warning",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0012",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "CO-0012",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S2"
+    },
+    {
+      "event_id": "CO-0013",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "CO-0013",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S2"
+    },
+    {
+      "event_id": "CO-0014",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "CO-0014",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S2"
+    },
+    {
+      "event_id": "CO-0015",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "CO-0015",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S2"
+    },
+    {
+      "event_id": "CO-0016",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "CO-0016",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S2"
+    },
+    {
+      "event_id": "CO-0017",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "CO-0017",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S2"
+    },
+    {
+      "event_id": "CO-0018",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "CO-0018",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S2"
+    },
+    {
+      "event_id": "CO-0019",
+      "id": "CO013",
+      "message": "adjustment loss high",
+      "severity": "info",
+      "step_id": ""
+    },
+    {
+      "event_id": "CO-0019",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "CO-0019",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S2"
+    },
+    {
+      "event_id": "CO-0020",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "CO-0020",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S2"
+    },
+    {
+      "event_id": "CO-0023",
+      "id": "CO011",
+      "message": "step is marked movable",
+      "severity": "info",
+      "step_id": "S4"
+    },
+    {
+      "event_id": "CO-0027",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "CO-0027",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S2"
+    },
+    {
+      "event_id": "CO-0030",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "CO-0030",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S2"
+    },
+    {
+      "event_id": "CO-0033",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "CO-0033",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S2"
+    },
+    {
+      "event_id": "CO-0035",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "CO-0035",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S2"
+    },
+    {
+      "event_id": "CO-0036",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S1"
+    },
+    {
+      "event_id": "CO-0036",
+      "id": "CO010",
+      "message": "move outside the stop",
+      "severity": "info",
+      "step_id": "S2"
+    }
+  ],
+  "rows": [
+    {
+      "category": "prepare",
+      "event_id": "CO-0001",
+      "internal_min": 14.0,
+      "rule_id": "CO010",
+      "step_id": "S1",
+      "step_name": "Get tools and material"
+    },
+    {
+      "category": "transport",
+      "event_id": "CO-0001",
+      "internal_min": 10.0,
+      "rule_id": "CO010",
+      "step_id": "S2",
+      "step_name": "Move die cart"
+    },
+    {
+      "category": "prepare",
+      "event_id": "CO-0002",
+      "internal_min": 13.0,
+      "rule_id": "CO010",
+      "step_id": "S1",
+      "step_name": "Get tools and material"
+    },
+    {
+      "category": "transport",
+      "event_id": "CO-0002",
+      "internal_min": 6.0,
+      "rule_id": "CO010",
+      "step_id": "S2",
+      "step_name": "Move die cart"
+    },
+    {
+      "category": "prepare",
+      "event_id": "CO-0003",
+      "internal_min": 12.0,
+      "rule_id": "CO010",
+      "step_id": "S1",
+      "step_name": "Get tools and material"
+    },
+    {
+      "category": "transport",
+      "event_id": "CO-0003",
+      "internal_min": 8.0,
+      "rule_id": "CO010",
+      "step_id": "S2",
+      "step_name": "Move die cart"
+    },
+    {
+      "category": "prepare",
+      "event_id": "CO-0004",
+      "internal_min": 11.0,
+      "rule_id": "CO010",
+      "step_id": "S1",
+      "step_name": "Get tools and material"
+    },
+    {
+      "category": "transport",
+      "event_id": "CO-0004",
+      "internal_min": 9.0,
+      "rule_id": "CO010",
+      "step_id": "S2",
+      "step_name": "Move die cart"
+    },
+    {
+      "category": "prepare",
+      "event_id": "CO-0005",
+      "internal_min": 13.0,
+      "rule_id": "CO010",
+      "step_id": "S1",
+      "step_name": "Get tools and material"
+    },
+    {
+      "category": "transport",
+      "event_id": "CO-0005",
+      "internal_min": 9.0,
+      "rule_id": "CO010",
+      "step_id": "S2",
+      "step_name": "Move die cart"
+    },
+    {
+      "category": "prepare",
+      "event_id": "CO-0006",
+      "internal_min": 12.0,
+      "rule_id": "CO010",
+      "step_id": "S1",
+      "step_name": "Get tools and material"
+    },
+    {
+      "category": "transport",
+      "event_id": "CO-0006",
+      "internal_min": 9.0,
+      "rule_id": "CO010",
+      "step_id": "S2",
+      "step_name": "Move die cart"
+    },
+    {
+      "category": "prepare",
+      "event_id": "CO-0007",
+      "internal_min": 13.0,
+      "rule_id": "CO010",
+      "step_id": "S1",
+      "step_name": "Get tools and material"
+    },
+    {
+      "category": "transport",
+      "event_id": "CO-0007",
+      "internal_min": 6.0,
+      "rule_id": "CO010",
+      "step_id": "S2",
+      "step_name": "Move die cart"
+    },
+    {
+      "category": "prepare",
+      "event_id": "CO-0008",
+      "internal_min": 13.0,
+      "rule_id": "CO010",
+      "step_id": "S1",
+      "step_name": "Get tools and material"
+    },
+    {
+      "category": "transport",
+      "event_id": "CO-0008",
+      "internal_min": 7.0,
+      "rule_id": "CO010",
+      "step_id": "S2",
+      "step_name": "Move die cart"
+    },
+    {
+      "category": "prepare",
+      "event_id": "CO-0009",
+      "internal_min": 12.0,
+      "rule_id": "CO010",
+      "step_id": "S1",
+      "step_name": "Get tools and material"
+    },
+    {
+      "category": "transport",
+      "event_id": "CO-0009",
+      "internal_min": 9.0,
+      "rule_id": "CO010",
+      "step_id": "S2",
+      "step_name": "Move die cart"
+    },
+    {
+      "category": "prepare",
+      "event_id": "CO-0010",
+      "internal_min": 12.0,
+      "rule_id": "CO010",
+      "step_id": "S1",
+      "step_name": "Get tools and material"
+    },
+    {
+      "category": "transport",
+      "event_id": "CO-0010",
+      "internal_min": 6.0,
+      "rule_id": "CO010",
+      "step_id": "S2",
+      "step_name": "Move die cart"
+    },
+    {
+      "category": "prepare",
+      "event_id": "CO-0011",
+      "internal_min": 14.0,
+      "rule_id": "CO010",
+      "step_id": "S1",
+      "step_name": "Get tools and material"
+    },
+    {
+      "category": "transport",
+      "event_id": "CO-0011",
+      "internal_min": 6.0,
+      "rule_id": "CO010",
+      "step_id": "S2",
+      "step_name": "Move die cart"
+    },
+    {
+      "category": "prepare",
+      "event_id": "CO-0012",
+      "internal_min": 14.0,
+      "rule_id": "CO010",
+      "step_id": "S1",
+      "step_name": "Get tools and material"
+    },
+    {
+      "category": "transport",
+      "event_id": "CO-0012",
+      "internal_min": 6.0,
+      "rule_id": "CO010",
+      "step_id": "S2",
+      "step_name": "Move die cart"
+    },
+    {
+      "category": "prepare",
+      "event_id": "CO-0013",
+      "internal_min": 11.0,
+      "rule_id": "CO010",
+      "step_id": "S1",
+      "step_name": "Get tools and material"
+    },
+    {
+      "category": "transport",
+      "event_id": "CO-0013",
+      "internal_min": 6.0,
+      "rule_id": "CO010",
+      "step_id": "S2",
+      "step_name": "Move die cart"
+    },
+    {
+      "category": "prepare",
+      "event_id": "CO-0014",
+      "internal_min": 13.0,
+      "rule_id": "CO010",
+      "step_id": "S1",
+      "step_name": "Get tools and material"
+    },
+    {
+      "category": "transport",
+      "event_id": "CO-0014",
+      "internal_min": 6.0,
+      "rule_id": "CO010",
+      "step_id": "S2",
+      "step_name": "Move die cart"
+    },
+    {
+      "category": "prepare",
+      "event_id": "CO-0015",
+      "internal_min": 12.0,
+      "rule_id": "CO010",
+      "step_id": "S1",
+      "step_name": "Get tools and material"
+    },
+    {
+      "category": "transport",
+      "event_id": "CO-0015",
+      "internal_min": 7.0,
+      "rule_id": "CO010",
+      "step_id": "S2",
+      "step_name": "Move die cart"
+    },
+    {
+      "category": "prepare",
+      "event_id": "CO-0016",
+      "internal_min": 11.0,
+      "rule_id": "CO010",
+      "step_id": "S1",
+      "step_name": "Get tools and material"
+    },
+    {
+      "category": "transport",
+      "event_id": "CO-0016",
+      "internal_min": 10.0,
+      "rule_id": "CO010",
+      "step_id": "S2",
+      "step_name": "Move die cart"
+    },
+    {
+      "category": "prepare",
+      "event_id": "CO-0017",
+      "internal_min": 10.0,
+      "rule_id": "CO010",
+      "step_id": "S1",
+      "step_name": "Get tools and material"
+    },
+    {
+      "category": "transport",
+      "event_id": "CO-0017",
+      "internal_min": 8.0,
+      "rule_id": "CO010",
+      "step_id": "S2",
+      "step_name": "Move die cart"
+    },
+    {
+      "category": "prepare",
+      "event_id": "CO-0018",
+      "internal_min": 12.0,
+      "rule_id": "CO010",
+      "step_id": "S1",
+      "step_name": "Get tools and material"
+    },
+    {
+      "category": "transport",
+      "event_id": "CO-0018",
+      "internal_min": 7.0,
+      "rule_id": "CO010",
+      "step_id": "S2",
+      "step_name": "Move die cart"
+    },
+    {
+      "category": "prepare",
+      "event_id": "CO-0019",
+      "internal_min": 8.0,
+      "rule_id": "CO010",
+      "step_id": "S1",
+      "step_name": "Get tools and material"
+    },
+    {
+      "category": "transport",
+      "event_id": "CO-0019",
+      "internal_min": 5.0,
+      "rule_id": "CO010",
+      "step_id": "S2",
+      "step_name": "Move die cart"
+    },
+    {
+      "category": "prepare",
+      "event_id": "CO-0020",
+      "internal_min": 13.0,
+      "rule_id": "CO010",
+      "step_id": "S1",
+      "step_name": "Get tools and material"
+    },
+    {
+      "category": "transport",
+      "event_id": "CO-0020",
+      "internal_min": 9.0,
+      "rule_id": "CO010",
+      "step_id": "S2",
+      "step_name": "Move die cart"
+    },
+    {
+      "category": "clean",
+      "event_id": "CO-0023",
+      "internal_min": 6.0,
+      "rule_id": "CO011",
+      "step_id": "S4",
+      "step_name": "Clean station"
+    },
+    {
+      "category": "prepare",
+      "event_id": "CO-0027",
+      "internal_min": 12.0,
+      "rule_id": "CO010",
+      "step_id": "S1",
+      "step_name": "Get tools and material"
+    },
+    {
+      "category": "transport",
+      "event_id": "CO-0027",
+      "internal_min": 7.0,
+      "rule_id": "CO010",
+      "step_id": "S2",
+      "step_name": "Move die cart"
+    },
+    {
+      "category": "prepare",
+      "event_id": "CO-0030",
+      "internal_min": 10.0,
+      "rule_id": "CO010",
+      "step_id": "S1",
+      "step_name": "Get tools and material"
+    },
+    {
+      "category": "transport",
+      "event_id": "CO-0030",
+      "internal_min": 10.0,
+      "rule_id": "CO010",
+      "step_id": "S2",
+      "step_name": "Move die cart"
+    },
+    {
+      "category": "prepare",
+      "event_id": "CO-0033",
+      "internal_min": 13.0,
+      "rule_id": "CO010",
+      "step_id": "S1",
+      "step_name": "Get tools and material"
+    },
+    {
+      "category": "transport",
+      "event_id": "CO-0033",
+      "internal_min": 7.0,
+      "rule_id": "CO010",
+      "step_id": "S2",
+      "step_name": "Move die cart"
+    },
+    {
+      "category": "prepare",
+      "event_id": "CO-0035",
+      "internal_min": 10.0,
+      "rule_id": "CO010",
+      "step_id": "S1",
+      "step_name": "Get tools and material"
+    },
+    {
+      "category": "transport",
+      "event_id": "CO-0035",
+      "internal_min": 10.0,
+      "rule_id": "CO010",
+      "step_id": "S2",
+      "step_name": "Move die cart"
+    },
+    {
+      "category": "prepare",
+      "event_id": "CO-0036",
+      "internal_min": 13.0,
+      "rule_id": "CO010",
+      "step_id": "S1",
+      "step_name": "Get tools and material"
+    },
+    {
+      "category": "transport",
+      "event_id": "CO-0036",
+      "internal_min": 6.0,
+      "rule_id": "CO010",
+      "step_id": "S2",
+      "step_name": "Move die cart"
+    }
+  ]
+}

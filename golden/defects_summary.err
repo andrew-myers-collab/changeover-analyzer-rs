@@ -1,0 +1,15 @@
+CO001 error - - events line 6: empty event_id
+CO002 error D1 - duplicate event_id
+CO002 error D1 S1 duplicate step_id in this event
+CO003 error D1 S4 step end is before start
+CO001 error D1 S5 bad movable value 'maybe'
+CO001 error D1 S6 second must be in 0..59, not 61
+CO001 error D10 - bad date-time '2026-03-02 08:00'
+CO001 error D2 - day 30 must be in range 1..28 for month 2 in year 2026
+CO003 error D3 - first_good_at is not after stop_at
+CO001 error D4 - time data '2026-13-01T08:00' does not match format '%Y-%m-%dT%H:%M'
+CO001 error D5 - steps line 11: empty event_id or step_id
+CO001 error D7 - second must be in 0..59, not 60
+CO001 error D8 - unconverted data remains: 0
+CO001 error D9 - year must be in 1..9999, not 0
+CO004 error X9 S1 step names an unknown event
