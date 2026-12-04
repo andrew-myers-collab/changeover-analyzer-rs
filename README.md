@@ -1,5 +1,7 @@
 # changeover-analyzer-rs
 
+[![ci](https://github.com/andrew-myers-collab/changeover-analyzer-rs/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/changeover-analyzer-rs/actions/workflows/ci.yml)
+
 A Rust port of the Python tool `changeover-analyzer`. Same rules, same rule IDs, same rounding, same exit codes, same results on the same synthetic data.
 
 ## Problem statement
